@@ -31,5 +31,16 @@
     "details": [
       "Renamed connector: Notifications \u2192 Notifications [DEPRECATED]."
     ]
+  },
+  {
+    "date": "December 01, 2026",
+    "summary": "3 connectors added; 1 connector removed; 1 metadata/product change. Added connector: Fin & Ops Apps (Dynamics 365) (Premium, Production; GCC). Added connector: Microsoft Dataverse (Premium, Production; GCC, GCC High, DoD). Added connector: Microsoft Dataverse (Premium, Production; GCC, GCC High, DoD). Removed connector: Office 365 Outlook (previously Standard, Production; GCC, GCC High, DoD). Changed release status for Azure Maps: Preview \u2192 Production.",
+    "details": [
+      "Added connector: Fin & Ops Apps (Dynamics 365) (Premium, Production; GCC).",
+      "Added connector: Microsoft Dataverse (Premium, Production; GCC, GCC High, DoD).",
+      "Added connector: Microsoft Dataverse (Premium, Production; GCC, GCC High, DoD).",
+      "Removed connector: Office 365 Outlook (previously Standard, Production; GCC, GCC High, DoD).",
+      "Changed release status for Azure Maps: Preview \u2192 Production."
+    ]
   }
 ]

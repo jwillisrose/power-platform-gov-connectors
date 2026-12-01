@@ -1,8 +1,8 @@
 {
   "source_dates": {
-    "https://learn.microsoft.com/en-us/connectors/connector-reference/": "2026-09-22T19:07:00Z",
-    "https://learn.microsoft.com/en-us/connectors/connector-reference/connector-reference-powerapps-connectors": "2026-09-22T19:07:00Z",
-    "https://learn.microsoft.com/en-us/connectors/connector-reference/connector-reference-powerautomate-connectors": "2026-09-22T19:07:00Z"
+    "https://learn.microsoft.com/en-us/connectors/connector-reference/": "2026-11-21T01:06:00Z",
+    "https://learn.microsoft.com/en-us/connectors/connector-reference/connector-reference-powerapps-connectors": "2026-11-21T01:06:00Z",
+    "https://learn.microsoft.com/en-us/connectors/connector-reference/connector-reference-powerautomate-connectors": "2026-11-21T01:06:00Z"
   },
   "records": [
     {
@@ -848,7 +848,7 @@
         "Power Apps"
       ],
       "tier": "Standard",
-      "status": "Preview",
+      "status": "Production",
       "publisher": "Microsoft",
       "publisher_raw": "Microsoft",
       "available_in": "GCC, GCC High, DoD",
@@ -2354,6 +2354,32 @@
       "logo_path": "assets/logos/39caa7f6a397a2.png"
     },
     {
+      "learn_url": "https://learn.microsoft.com/en-us/connectors/dynamicsax/",
+      "name": "Fin & Ops Apps (Dynamics 365)",
+      "icon_url": "https://conn-afd-prod-endpoint-bmc9bqahasf3grgk.b01.azurefd.net/releases/v1.0.1797/1.0.1797.4609/dynamicsax/icon.png",
+      "availability": {
+        "GCC": true,
+        "GCC High": false,
+        "DoD": false
+      },
+      "availability_products": [
+        "Power Apps",
+        "Power Automate"
+      ],
+      "products": [
+        "Logic Apps",
+        "Power Automate",
+        "Power Apps"
+      ],
+      "tier": "Premium",
+      "status": "Production",
+      "publisher": "Microsoft",
+      "publisher_raw": "Microsoft",
+      "available_in": "GCC",
+      "products_display": "Logic Apps, Power Automate, Power Apps",
+      "logo_path": "assets/logos/57e2deae98e372.png"
+    },
+    {
       "learn_url": "https://learn.microsoft.com/en-us/connectors/webmerge/",
       "name": "Formstack Documents",
       "icon_url": "https://conn-afd-prod-endpoint-bmc9bqahasf3grgk.b01.azurefd.net/releases/v1.0.1773/1.0.1773.4378/webmerge/icon.png",
@@ -3179,6 +3205,55 @@
       "logo_path": "assets/logos/a76d1f6d16a753.png"
     },
     {
+      "learn_url": "https://learn.microsoft.com/en-us/connectors/commondataserviceforapps/",
+      "name": "Microsoft Dataverse",
+      "icon_url": "https://static.powerapps.com/resource/ppcr/releases/v1.0.1811/1.0.1811.4743/commondataserviceforapps/icon.png",
+      "availability": {
+        "GCC": true,
+        "GCC High": true,
+        "DoD": true
+      },
+      "availability_products": [
+        "Power Apps",
+        "Power Automate"
+      ],
+      "products": [
+        "Power Automate",
+        "Power Apps"
+      ],
+      "tier": "Premium",
+      "status": "Production",
+      "publisher": "Microsoft",
+      "publisher_raw": "Microsoft",
+      "available_in": "GCC, GCC High, DoD",
+      "products_display": "Power Automate, Power Apps",
+      "logo_path": "assets/logos/ed4add9c67dac9.png"
+    },
+    {
+      "learn_url": "https://learn.microsoft.com/en-us/connectors/commondataservice/",
+      "name": "Microsoft Dataverse",
+      "icon_url": "https://static.powerapps.com/resource/ppcr/releases/v1.0.1816/1.0.1816.4770/commondataservice/icon.png",
+      "availability": {
+        "GCC": true,
+        "GCC High": true,
+        "DoD": true
+      },
+      "availability_products": [
+        "Power Automate"
+      ],
+      "products": [
+        "Logic Apps",
+        "Power Automate"
+      ],
+      "tier": "Premium",
+      "status": "Production",
+      "publisher": "Microsoft",
+      "publisher_raw": "Microsoft",
+      "available_in": "GCC, GCC High, DoD",
+      "products_display": "Logic Apps, Power Automate",
+      "logo_path": "assets/logos/3d5fce8fd2329c.png"
+    },
+    {
       "learn_url": "https://learn.microsoft.com/en-us/connectors/wdatp/",
       "name": "Microsoft Defender ATP",
       "icon_url": "https://static.powerapps.com/resource/ppcr/releases/v1.0.1806/1.0.1806.4679/wdatp/icon.png",
@@ -3562,32 +3637,6 @@
       "available_in": "GCC, GCC High, DoD",
       "products_display": "Logic Apps, Power Automate, Power Apps",
       "logo_path": "assets/logos/e0548fb9961043.png"
-    },
-    {
-      "learn_url": "https://learn.microsoft.com/en-us/connectors/office365/",
-      "name": "Office 365 Outlook",
-      "icon_url": "https://static.powerapps.com/resource/ppcr/releases/v1.0.1813/1.0.1813.4756/office365/icon.png",
-      "availability": {
-        "GCC": true,
-        "GCC High": true,
-        "DoD": true
-      },
-      "availability_products": [
-        "Power Apps",
-        "Power Automate"
-      ],
-      "products": [
-        "Logic Apps",
-        "Power Automate",
-        "Power Apps"
-      ],
-      "tier": "Standard",
-      "status": "Production",
-      "publisher": "Microsoft",
-      "publisher_raw": "Microsoft",
-      "available_in": "GCC, GCC High, DoD",
-      "products_display": "Logic Apps, Power Automate, Power Apps",
-      "logo_path": "assets/logos/9e56eb8bcd603a.png"
     },
     {
       "learn_url": "https://learn.microsoft.com/en-us/connectors/office365users/",
